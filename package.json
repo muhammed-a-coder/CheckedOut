@@ -1,0 +1,12 @@
+{
+  "name": "checked-out",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A shared closet run like a library: checkouts, due dates, a hold queue and an overdue list.",
+  "homepage": "https://muhammed-a-coder.github.io/CheckedOut/",
+  "license": "MIT",
+  "author": "Muhammed Azzouz Ali (https://github.com/muhammed-a-coder)",
+  "scripts": {
+    "test": "node --test test/logic.test.js"
+  }
+}
