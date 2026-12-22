@@ -908,9 +908,14 @@ textarea:focus {
     border-bottom: 1px solid var(--line);
   }
 
+  .chips {
+    gap: 0.35rem;
+  }
+
   .chip {
     font-size: var(--fs-11);
     padding: 0.3rem 0.6rem;
+    min-height: 1.9rem;
   }
 
   input,
